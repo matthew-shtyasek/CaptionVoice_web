@@ -1,0 +1,16 @@
+triton:
+  host: triton
+  port: 8000
+
+redis:
+  host: redis
+  port: 6379
+
+tokenizers:
+  vocab_path: tokenizers/tinytoken-vocab.json
+  merges_path: tokenizers/tinytoken-merges.txt
+
+
+models:
+  caption_model: 'image_caption'
+  translate_model: 'translate'

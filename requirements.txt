@@ -1,0 +1,10 @@
+pyyaml==6.0.2
+faststream[redis]==0.5.48
+pillow==11.3.0
+aioredis==2.0.1
+tritonclient[http]==2.59.0
+httpx==0.28.1
+albumentations==2.0.8
+torch==2.7.1
+numpy==2.3.2
+tokenizers==0.21.4
